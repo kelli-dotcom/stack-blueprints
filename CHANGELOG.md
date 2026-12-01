@@ -4,6 +4,22 @@ All updates are opt-in. Nothing updates on its own. A dev reads this file
 first, then chooses whether to update, and stays on the old version for
 as long as they want.
 
+## 1.0.3 — 2026-12-01
+
+What changed in this release:
+
+- Filled in `MASTER_SPEC.md` as the stack-blueprints spec.
+- Registry verified: `stack-selector` is listed in repoverse-master's `SKILL_REGISTRY.md` with its exact trigger, "Use when starting a new project."
+- The Cyan-variant agent-etiquette skill file was not touched.
+
+What breaks in 1.0.3:
+
+- Nothing breaking.
+
+What a dev should check before updating:
+
+- Read this entry first, then update only if they want the new bits.
+
 ## 1.0.2 — 2026-11-28
 
 What changed in this release:
